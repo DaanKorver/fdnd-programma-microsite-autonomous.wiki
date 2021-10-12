@@ -1,5 +1,7 @@
 **Tijdens de ontwerpfase, hebben wij een aantal schetsen gemaakt met behulp van pen, papier en figma. Hierbij hebben wij de oude programma microsite van FDND erbij gepakt. Op de oude site, is te zien dat er niet veel gebruik is gemaakt van de volledige breedte. Dit hebben wij toegepast in ons design. Wij hebben de hero sectie samen met de footer (en de rest van de content) een volledige breedte gegeven.**
 
+![hero-section](https://raw.githubusercontent.com/DaanKorver/fdnd-programma-microsite-autonomous/main/docs/header.png)
+
 ## ❌ iteratie 1
 
 In de eerste iteratie was het idee dat wij een modal window gingen realiseren. Dit was echter geen goed idee geweest nadat wij feedback hebben ontvangen van de opdrachtgever. Dit omdat een modal eigenlijk bedoeld is om de gebruiker van zijn huidige taak moet onderbreken.
@@ -20,7 +22,7 @@ Na het realiseren en het schetsen van het eerste ontwerp, moesten wij door een m
 
 ![new design](https://raw.githubusercontent.com/DaanKorver/fdnd-programma-microsite-autonomous/main/docs/sprint-semester-section.png)
 
-## Sprint detail Pagina
+## 🏃 Sprint detail Pagina
 
 In de sprint detail pagina, wordt er informatie getoont:
 * Naam van de sprint
