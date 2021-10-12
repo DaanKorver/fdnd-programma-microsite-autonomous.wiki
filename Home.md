@@ -8,5 +8,5 @@
 
 🧭 Navigeer door deze repository heen.
 - [💻 Code](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous)
-- [⚠️ Issues](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues)
+- [🛑 Issues](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues)
 - [🚧 Github Projects](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/projects)
