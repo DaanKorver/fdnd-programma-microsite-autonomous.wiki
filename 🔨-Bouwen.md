@@ -9,10 +9,10 @@ Voordat Abdurabi de opleiding heeft verlaten, heeft hij de header gemaakt. Die b
 HTML
 
 ```
-    <header>
-        <img src="/assets/logo.svg" alt="logo" class="logo">
-        <p class="fdnd"> Frontend<br>Design & Development</p>
-    </header>
+<header>
+  <img src="/assets/logo.svg" alt="logo" class="logo">
+  <p class="fdnd"> Frontend<br>Design & Development</p>
+</header>
 ```
 
 CSS 
