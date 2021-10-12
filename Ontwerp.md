@@ -8,6 +8,6 @@ In de eerste iteratie was het idee dat wij een modal window gingen realiseren. D
 
 ## iteratie 2
 
-Na het realiseren en het schetsen van het eerste ontwerp, moesten wij door een muur gaan breken om te realiseren dat een modal window eigenlijk geen goeie oplossing is voor deze site. Aangezien wij geen goed gebruik hebben gemaakt van de styleguide, hebben wij bij de preview van de sprints, de CTA's laten stacken. Dit omdat het in de styleguide staat. Wij hebben uiteindelijk alle modal windows verwijderd, en hiervoor een andere detail sprint pagina ontworpen.
+Na het realiseren en het schetsen van het eerste ontwerp, moesten wij door een muur gaan breken om te realiseren dat een modal window eigenlijk geen goeie oplossing is voor deze site. Aangezien wij geen goed gebruik hebben gemaakt van de styleguide, hebben wij bij de preview van de sprints, de CTA's laten stacken. Dit omdat het in de styleguide staat. Wij hebben uiteindelijk alle modal windows verwijderd, en hiervoor een andere detail sprint pagina ontworpen. Na het ontwerpen van de sprint/semester sectie, hebben wij de navigatie menu ontworpen, die ook gebruikersvriendelijk is op een mobiele telefoon. De navigatie menu is "draggable" en responsive.
 
 ![new design](https://media.discordapp.net/attachments/871761581590052925/897416364279603220/Screenshot_2021-10-12_at_11.32.08.png?width=1788&height=1137)
