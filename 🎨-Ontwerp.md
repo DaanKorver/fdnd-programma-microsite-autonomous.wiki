@@ -8,7 +8,7 @@ In de eerste iteratie was het idee dat wij een modal window gingen realiseren. D
 
 👴 _Oude design_
 
-![old design](https://cdn.discordapp.com/attachments/871761581590052925/897415053261803590/Screenshot_2021-10-12_at_11.23.44.png)
+![old design](https://raw.githubusercontent.com/DaanKorver/fdnd-programma-microsite-autonomous/main/docs/figma_design.png)
 
 ## ✅ iteratie 2
 
@@ -18,7 +18,7 @@ Na het realiseren en het schetsen van het eerste ontwerp, moesten wij door een m
 
 👶 _Nieuwe design_
 
-![new design](https://media.discordapp.net/attachments/871761581590052925/897416364279603220/Screenshot_2021-10-12_at_11.32.08.png?width=1788&height=1137)
+![new design](https://raw.githubusercontent.com/DaanKorver/fdnd-programma-microsite-autonomous/main/docs/sprint-semester-section.png)
 
 ## Sprint detail Pagina
 
