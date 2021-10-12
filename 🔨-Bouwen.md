@@ -33,4 +33,8 @@ header {
 .fdnd {
   border-left: 1px solid var(--white);
   padding-left: 1em;
-}```
+}
+```
+
+### Justin 
+Justin heeft de hero section, de footer en de sprint-semester section gebouwd. Dit is gedaan met behulp van HTML, CSS en Javascript. Justin  heeft eerst de HTML geschreven 
