@@ -4,8 +4,20 @@ Voordat we waren begonnen met bouwen, hebben wij met z'n drieeën de taken verde
 ![golden-rules](https://raw.githubusercontent.com/DaanKorver/fdnd-programma-microsite-autonomous/main/docs/golden-rules.jpg)
 
 ### Abdurabi
-Voordat Abdurabi de opleiding heeft verlaten, heeft hij de header gemaakt. Die bevat het logo van de HvA. Dit heeft hij gedaan met HTML & CSS. 
-```header {
+Voordat Abdurabi de opleiding heeft verlaten, heeft hij de header gemaakt. Die bevat het logo van de HvA. Dit heeft hij gedaan met HTML & CSS.
+
+HTML
+
+```
+    <header>
+        <img src="/assets/logo.svg" alt="logo" class="logo">
+        <p class="fdnd"> Frontend<br>Design & Development</p>
+    </header>
+```
+
+CSS 
+```
+header {
   display: flex;
   justify-content: flex-start;
   align-items: center;
