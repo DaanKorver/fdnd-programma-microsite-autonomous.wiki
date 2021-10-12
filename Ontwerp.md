@@ -1,6 +1,8 @@
+**Tijdens de ontwerpfase, hebben wij een aantal schetsen gemaakt met behulp van pen, papier en figma. Hierbij hebben wij de oude programma microsite van FDND erbij gepakt. Op de oude site, is te zien dat er niet veel gebruik is gemaakt van de volledige breedte. Dit hebben wij toegepast in ons design. Wij hebben de hero sectie samen met de footer (en de rest van de content) een volledige breedte gegeven.**
+
 ## iteratie 1
 
-Tijdens de ontwerpfase, hebben wij een aantal schetsen gemaakt met behulp van pen, papier en figma. Hierbij hebben wij de oude programma microsite van FDND erbij gepakt. Op de oude site, is te zien dat er niet veel gebruik is gemaakt van de volledige breedte. Dit hebben wij toegepast in ons design. Wij hebben de hero sectie samen met de footer (en de rest van de content) een volledige breedte gegeven. In de eerste iteratie was het idee dat wij een modal window gingen realiseren. Dit was echter geen goed idee geweest nadat wij feedback hebben ontvangen van de opdrachtgever. Dit omdat een modal eigenlijk bedoeld is om de gebruiker van zijn huidige taak moet onderbreken.
+In de eerste iteratie was het idee dat wij een modal window gingen realiseren. Dit was echter geen goed idee geweest nadat wij feedback hebben ontvangen van de opdrachtgever. Dit omdat een modal eigenlijk bedoeld is om de gebruiker van zijn huidige taak moet onderbreken.
 
 ![old design](https://cdn.discordapp.com/attachments/871761581590052925/897415053261803590/Screenshot_2021-10-12_at_11.23.44.png)
 
