@@ -39,4 +39,29 @@ header {
 ```
 
 ### Justin 
-Justin heeft de hero section, de footer en de sprint-semester section gebouwd. Dit is gedaan met behulp van HTML, CSS en Javascript. Justin  heeft eerst de HTML geschreven 
+Heeft de hero section, de footer en de sprint-semester section gebouwd. Dit is gedaan met behulp van HTML, CSS en Javascript.
+
+HTML - Hero Section
+```html
+    <div class="home">
+        <div class="fdnd__logo">
+            <span>FDND</span>
+        </div>
+        <div class="title">
+            <div>Programma</div>
+        </div>
+    </div>
+```
+CSS - Hero Section
+``` css
+.home .fdnd__logo span {
+  display: block;
+  padding: 0.5rem 1.2rem;
+  border: 1px solid var(--turquoise);
+  border-radius: var(--rounded);
+  box-shadow: calc(-1 * var(--shadow)) var(--shadow) 0 0 var(--turquoise);
+  color: var(--turquoise);
+  font-size: 2.5rem;
+  text-transform: lowercase;
+}
+```
