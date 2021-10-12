@@ -15,3 +15,12 @@ Vooral bij de performance waren wat issues maar dit is een lijst van wat wij heb
 
 Toen wij de site hierna opnieuw door Lighthouse haalde behaalde wij het volgende resultaat.
 ![Lightouse final stats](https://raw.githubusercontent.com/DaanKorver/fdnd-programma-microsite-autonomous/main/docs/lighthouse_optimized.gif)
+
+## 🪰 Bugs
+
+Wij hebben binnen 3 browsers onze site getest: Chrome, Firefox en Safari. Safari was de browser die het minst wilde meewerken als het gaat over moderen features. Veel CSS properties zoals gap zijn niet supported binnen Safari dus moesten wij hiervoor andere oplossingen voor vinden.
+
+```css
+/* gap: 10px; */
+margin-right: 10px;
+```
