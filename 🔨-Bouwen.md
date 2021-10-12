@@ -4,10 +4,10 @@ Voordat we waren begonnen met bouwen, hebben wij met z'n drieeën de taken verde
 
 <img src="https://raw.githubusercontent.com/DaanKorver/fdnd-programma-microsite-autonomous/main/docs/golden-rules.jpg" alt="Golden rules" width="400"/>
 
-### Abdurabi Taken:
+### 🚶‍♂️ Abdurabi Taken:
 - [🏔️ Header](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/9)
 
-### Justin Taken:
+### 🏋️ Justin  Taken:
 - [🦸 Hero Image](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/1)
 - [🦶 Footer](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/6)
 - [📠 Opdrachten/Leertaken](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/7)
@@ -15,7 +15,7 @@ Voordat we waren begonnen met bouwen, hebben wij met z'n drieeën de taken verde
 - [~💻 1 kolom sprint grid~](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/3)
 - [📓 Content Vullen](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/12)
 
-## Daan Taken: 
+## 🔥 Daan Taken: 
 - [🎟️ JSON Object](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/8)
 - [🦴 CSS Variables](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/11)
 - [📃 Sprint Detail Page](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/19)
@@ -25,4 +25,4 @@ Voordat we waren begonnen met bouwen, hebben wij met z'n drieeën de taken verde
 - [~🖼Modal Window~](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/4)
 - [📓 Content Vullen](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/12)
 
-Verder waren er natuurlijk feedback issues. Deze zijn te zien in [Github Issues](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues).
+Verder waren er natuurlijk feedback en optimalisatie problemen. Deze zijn te zien in [Github Issues](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues).
