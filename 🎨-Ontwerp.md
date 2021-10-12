@@ -4,6 +4,8 @@
 
 In de eerste iteratie was het idee dat wij een modal window gingen realiseren. Dit was echter geen goed idee geweest nadat wij feedback hebben ontvangen van de opdrachtgever. Dit omdat een modal eigenlijk bedoeld is om de gebruiker van zijn huidige taak moet onderbreken.
 
+
+
 👴 _Oude design_
 
 ![old design](https://cdn.discordapp.com/attachments/871761581590052925/897415053261803590/Screenshot_2021-10-12_at_11.23.44.png)
@@ -11,6 +13,8 @@ In de eerste iteratie was het idee dat wij een modal window gingen realiseren. D
 ## ✅ iteratie 2
 
 Na het realiseren en het schetsen van het eerste ontwerp, moesten wij door een muur gaan breken om te realiseren dat een modal window eigenlijk geen goeie oplossing is voor deze site. Aangezien wij geen goed gebruik hebben gemaakt van de styleguide, hebben wij bij de preview van de sprints, de CTA's laten stacken. Dit omdat het in de styleguide staat. Wij hebben uiteindelijk alle modal windows verwijderd, en hiervoor een andere detail sprint pagina ontworpen. Na het ontwerpen van de sprint/semester sectie, hebben wij de navigatie menu ontworpen, die ook gebruikersvriendelijk is op een mobiele telefoon. De navigatie menu is "draggable" en responsive.
+
+
 
 👶 _Nieuwe design_
 
