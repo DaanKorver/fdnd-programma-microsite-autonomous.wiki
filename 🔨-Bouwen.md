@@ -4,10 +4,10 @@ Voordat we waren begonnen met bouwen, hebben wij met z'n drieeën de taken verde
 
 <img src="https://raw.githubusercontent.com/DaanKorver/fdnd-programma-microsite-autonomous/main/docs/golden-rules.jpg" alt="Golden rules" width="400"/>
 
-### 🚶‍♂️ Abdurabi Taken:
+## 🚶‍♂️ Abdurabi Taken:
 - [🏔️ Header](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/9)
 
-### 🏋️ Justin  Taken:
+## 🏋️ Justin  Taken:
 - [🦸 Hero Image](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/1)
 - [🦶 Footer](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/6)
 - [📠 Opdrachten/Leertaken](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/7)
