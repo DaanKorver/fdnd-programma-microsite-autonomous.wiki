@@ -19,3 +19,16 @@ Na het realiseren en het schetsen van het eerste ontwerp, moesten wij door een m
 👶 _Nieuwe design_
 
 ![new design](https://media.discordapp.net/attachments/871761581590052925/897416364279603220/Screenshot_2021-10-12_at_11.32.08.png?width=1788&height=1137)
+
+## Sprint detail Pagina
+
+In de sprint detail pagina, wordt er informatie getoont:
+* Naam van de sprint
+* Datum van de sprint wanneer die begint
+* Beschrijving van de sprint
+* Links naar projecten van studenten
+* Beeldmateriaal
+
+Dit hebben wij uiteindelijk ontworpen voor de pagina.
+
+![sprint-detail-page](https://raw.githubusercontent.com/DaanKorver/fdnd-programma-microsite-autonomous/main/docs/sprint-detail.png)
