@@ -5,7 +5,7 @@ Voordat we waren begonnen met bouwen, hebben wij met z'n drieeën de taken verde
 
 ### Abdurabi
 Voordat Abdurabi de opleiding heeft verlaten, heeft hij de header gemaakt. Die bevat het logo van de HvA. Dit heeft hij gedaan met HTML & CSS. 
-``header {
+```header {
   display: flex;
   justify-content: flex-start;
   align-items: center;
@@ -21,4 +21,4 @@ Voordat Abdurabi de opleiding heeft verlaten, heeft hij de header gemaakt. Die b
 .fdnd {
   border-left: 1px solid var(--white);
   padding-left: 1em;
-}``
+}```
