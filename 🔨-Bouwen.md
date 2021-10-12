@@ -2,66 +2,27 @@ Voordat we waren begonnen met bouwen, hebben wij met z'n drieeën de taken verde
 
 💛 _Golden Rules_
 
-
 <img src="https://raw.githubusercontent.com/DaanKorver/fdnd-programma-microsite-autonomous/main/docs/golden-rules.jpg" alt="Golden rules" width="400"/>
 
-### Abdurabi
-Voordat Abdurabi de opleiding heeft verlaten, heeft hij de header gemaakt. Die bevat het logo van de HvA. Dit heeft hij gedaan met HTML & CSS.
+### Abdurabi Taken:
+- [🏔️ Header](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/9)
 
-HTML
+### Justin Taken:
+- [🦸 Hero Image](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/1)
+- [🦶 Footer](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/6)
+- [📠 Opdrachten/Leertaken](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/7)
+- [🍱 Redesign sprint grid](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/18)
+- [~💻 1 kolom sprint grid~](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/3)
+- [📓 Content Vullen](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/12)
 
-```html
-<header>
-  <img src="/assets/logo.svg" alt="logo" class="logo">
-  <p class="fdnd"> Frontend<br>Design & Development</p>
-</header>
-```
+## Daan Taken: 
+- [🎟️ JSON Object](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/8)
+- [🦴 CSS Variables](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/11)
+- [📃 Sprint Detail Page](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/19)
+- [🧭 Navigation](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/10)
+- Javascript
+- [🍱 Redesign sprint grid](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/18)
+- [~🖼Modal Window~](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/4)
+- [📓 Content Vullen](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues/12)
 
-CSS 
-```css
-header {
-  display: flex;
-  justify-content: flex-start;
-  align-items: center;
-  margin-left: 1em;
-}
-
-.logo {
-  width: 200px;
-  height: 150px;
-  margin: 0 1.8em;
-}
-
-.fdnd {
-  border-left: 1px solid var(--white);
-  padding-left: 1em;
-}
-```
-
-### Justin 
-Heeft de hero section, de footer en de sprint-semester section gebouwd. Dit is gedaan met behulp van HTML, CSS en Javascript.
-
-HTML - Hero Section
-```html
-    <div class="home">
-        <div class="fdnd__logo">
-            <span>FDND</span>
-        </div>
-        <div class="title">
-            <div>Programma</div>
-        </div>
-    </div>
-```
-CSS - Hero Section
-``` css
-.home .fdnd__logo span {
-  display: block;
-  padding: 0.5rem 1.2rem;
-  border: 1px solid var(--turquoise);
-  border-radius: var(--rounded);
-  box-shadow: calc(-1 * var(--shadow)) var(--shadow) 0 0 var(--turquoise);
-  color: var(--turquoise);
-  font-size: 2.5rem;
-  text-transform: lowercase;
-}
-``` 
+Verder waren er natuurlijk feedback issues. Deze zijn te zien in [Github Issues](https://github.com/DaanKorver/fdnd-programma-microsite-autonomous/issues).
